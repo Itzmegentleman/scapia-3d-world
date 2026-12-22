@@ -1,0 +1,242 @@
+[
+ {
+  "month": "2025-01",
+  "source": "recording",
+  "activeCards": 95117,
+  "spendCr": 123.5,
+  "contribPerCard": 98,
+  "revenuePerCard": 338,
+  "dpd30Pct": 2.0,
+  "runwayMonths": 43.2
+ },
+ {
+  "month": "2025-02",
+  "source": "interpolated",
+  "activeCards": 104995,
+  "spendCr": 136.43,
+  "contribPerCard": 99,
+  "revenuePerCard": 339,
+  "dpd30Pct": 2.04,
+  "runwayMonths": 43.81
+ },
+ {
+  "month": "2025-03",
+  "source": "interpolated",
+  "activeCards": 115900,
+  "spendCr": 150.7,
+  "contribPerCard": 100,
+  "revenuePerCard": 340,
+  "dpd30Pct": 2.08,
+  "runwayMonths": 44.43
+ },
+ {
+  "month": "2025-04",
+  "source": "interpolated",
+  "activeCards": 127936,
+  "spendCr": 166.48,
+  "contribPerCard": 101,
+  "revenuePerCard": 341,
+  "dpd30Pct": 2.12,
+  "runwayMonths": 45.04
+ },
+ {
+  "month": "2025-05",
+  "source": "interpolated",
+  "activeCards": 141223,
+  "spendCr": 183.9,
+  "contribPerCard": 101,
+  "revenuePerCard": 341,
+  "dpd30Pct": 2.16,
+  "runwayMonths": 45.66
+ },
+ {
+  "month": "2025-06",
+  "source": "interpolated",
+  "activeCards": 155890,
+  "spendCr": 203.15,
+  "contribPerCard": 102,
+  "revenuePerCard": 342,
+  "dpd30Pct": 2.2,
+  "runwayMonths": 46.27
+ },
+ {
+  "month": "2025-07",
+  "source": "interpolated",
+  "activeCards": 172080,
+  "spendCr": 224.41,
+  "contribPerCard": 103,
+  "revenuePerCard": 343,
+  "dpd30Pct": 2.24,
+  "runwayMonths": 46.89
+ },
+ {
+  "month": "2025-08",
+  "source": "recording",
+  "activeCards": 189951,
+  "spendCr": 247.9,
+  "contribPerCard": 104,
+  "revenuePerCard": 344,
+  "dpd30Pct": 2.28,
+  "runwayMonths": 47.5
+ },
+ {
+  "month": "2025-09",
+  "source": "interpolated",
+  "activeCards": 218285,
+  "spendCr": 289.82,
+  "contribPerCard": 107,
+  "revenuePerCard": 349,
+  "dpd30Pct": 2.33,
+  "runwayMonths": 43.56
+ },
+ {
+  "month": "2025-10",
+  "source": "interpolated",
+  "activeCards": 250847,
+  "spendCr": 338.83,
+  "contribPerCard": 109,
+  "revenuePerCard": 354,
+  "dpd30Pct": 2.38,
+  "runwayMonths": 39.61
+ },
+ {
+  "month": "2025-11",
+  "source": "interpolated",
+  "activeCards": 288265,
+  "spendCr": 396.12,
+  "contribPerCard": 112,
+  "revenuePerCard": 359,
+  "dpd30Pct": 2.43,
+  "runwayMonths": 35.67
+ },
+ {
+  "month": "2025-12",
+  "source": "interpolated",
+  "activeCards": 331264,
+  "spendCr": 463.11,
+  "contribPerCard": 114,
+  "revenuePerCard": 364,
+  "dpd30Pct": 2.47,
+  "runwayMonths": 31.73
+ },
+ {
+  "month": "2026-01",
+  "source": "interpolated",
+  "activeCards": 380678,
+  "spendCr": 541.41,
+  "contribPerCard": 117,
+  "revenuePerCard": 369,
+  "dpd30Pct": 2.52,
+  "runwayMonths": 27.79
+ },
+ {
+  "month": "2026-02",
+  "source": "interpolated",
+  "activeCards": 437463,
+  "spendCr": 632.97,
+  "contribPerCard": 119,
+  "revenuePerCard": 374,
+  "dpd30Pct": 2.57,
+  "runwayMonths": 23.84
+ },
+ {
+  "month": "2026-03",
+  "source": "recording",
+  "activeCards": 502718,
+  "spendCr": 740.0,
+  "contribPerCard": 122,
+  "revenuePerCard": 379,
+  "dpd30Pct": 2.62,
+  "runwayMonths": 19.9
+ },
+ {
+  "month": "2026-04",
+  "source": "interpolated",
+  "activeCards": 544921,
+  "spendCr": 819.55,
+  "contribPerCard": 125,
+  "revenuePerCard": 386,
+  "dpd30Pct": 2.67,
+  "runwayMonths": 26.19
+ },
+ {
+  "month": "2026-05",
+  "source": "interpolated",
+  "activeCards": 590668,
+  "spendCr": 907.64,
+  "contribPerCard": 128,
+  "revenuePerCard": 392,
+  "dpd30Pct": 2.71,
+  "runwayMonths": 32.48
+ },
+ {
+  "month": "2026-06",
+  "source": "interpolated",
+  "activeCards": 640254,
+  "spendCr": 1005.21,
+  "contribPerCard": 132,
+  "revenuePerCard": 399,
+  "dpd30Pct": 2.76,
+  "runwayMonths": 38.76
+ },
+ {
+  "month": "2026-07",
+  "source": "interpolated",
+  "activeCards": 694004,
+  "spendCr": 1113.26,
+  "contribPerCard": 135,
+  "revenuePerCard": 406,
+  "dpd30Pct": 2.81,
+  "runwayMonths": 45.05
+ },
+ {
+  "month": "2026-08",
+  "source": "interpolated",
+  "activeCards": 752266,
+  "spendCr": 1232.93,
+  "contribPerCard": 138,
+  "revenuePerCard": 413,
+  "dpd30Pct": 2.85,
+  "runwayMonths": 51.34
+ },
+ {
+  "month": "2026-09",
+  "source": "interpolated",
+  "activeCards": 815419,
+  "spendCr": 1365.46,
+  "contribPerCard": 142,
+  "revenuePerCard": 420,
+  "dpd30Pct": 2.9,
+  "runwayMonths": 57.62
+ },
+ {
+  "month": "2026-10",
+  "source": "interpolated",
+  "activeCards": 883874,
+  "spendCr": 1512.24,
+  "contribPerCard": 145,
+  "revenuePerCard": 426,
+  "dpd30Pct": 2.94,
+  "runwayMonths": 63.91
+ },
+ {
+  "month": "2026-11",
+  "source": "recording",
+  "activeCards": 958075,
+  "spendCr": 1674.8,
+  "contribPerCard": 148,
+  "revenuePerCard": 433,
+  "dpd30Pct": 2.99,
+  "runwayMonths": 70.2
+ },
+ {
+  "month": "2026-12",
+  "source": "recording",
+  "activeCards": 1018933,
+  "spendCr": 1754.7,
+  "contribPerCard": 147,
+  "revenuePerCard": 429,
+  "dpd30Pct": 3.03,
+  "runwayMonths": 70.1
+ }
+]

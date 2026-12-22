@@ -1,0 +1,110 @@
+{
+ "controls": {
+  "rewardRatePct": {
+   "min": 4,
+   "max": 12,
+   "step": 0.5,
+   "default": 10
+  },
+  "approvalCutoff": {
+   "min": 640,
+   "max": 760,
+   "step": 10,
+   "default": 700
+  }
+ },
+ "note": "Surrogate fitted to on-screen readings. If the existing repo has a simulation function, port that instead.",
+ "valueCrByRateAtCutoff700": [
+  [
+   4,
+   262.5
+  ],
+  [
+   6,
+   275
+  ],
+  [
+   6.5,
+   276
+  ],
+  [
+   8,
+   265
+  ],
+  [
+   10,
+   228.1
+  ],
+  [
+   12,
+   137
+  ]
+ ],
+ "valueDeltaCrByCutoff": [
+  [
+   640,
+   -78.5
+  ],
+  [
+   700,
+   0
+  ],
+  [
+   720,
+   1.9
+  ],
+  [
+   750,
+   1.7
+  ],
+  [
+   760,
+   1
+  ]
+ ],
+ "optimum": {
+  "rewardRatePct": 6.5,
+  "approvalCutoff": 720,
+  "valueCr": 277.9
+ },
+ "observedScenarios": [
+  {
+   "rate": 10,
+   "cutoff": 700,
+   "valueCr": 228.1,
+   "contribPerCard": 148.4,
+   "rewardPerCard": 190,
+   "paybackMonths": 18.1,
+   "cacInr": 1768,
+   "newCards12m": 1006368,
+   "spendPerCardInr": 17481
+  },
+  {
+   "rate": 6,
+   "cutoff": 750,
+   "valueCr": 276.7,
+   "contribPerCard": 221.6,
+   "rewardPerCard": 95,
+   "paybackMonths": 14.2,
+   "cacInr": 2061,
+   "newCards12m": 152512,
+   "spendPerCardInr": 14619
+  },
+  {
+   "rate": 10,
+   "cutoff": 640,
+   "valueCr": 149.6,
+   "contribPerCard": 117.5,
+   "paybackMonths": 22.9,
+   "newCards12m": 1730000
+  },
+  {
+   "rate": 4,
+   "cutoff": 700,
+   "valueCr": 262.5,
+   "contribPerCard": 212.6,
+   "paybackMonths": 16.7,
+   "newCards12m": 178470
+  }
+ ]
+}

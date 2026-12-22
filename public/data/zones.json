@@ -1,0 +1,117 @@
+[
+ {
+  "id": "core",
+  "label": "Unit economics core",
+  "position": [
+   0,
+   0,
+   0
+  ],
+  "accent": "#CE3E00",
+  "headlineMetric": "Contribution per card",
+  "panels": [
+   "KPI grid",
+   "Margin waterfall",
+   "Revenue vs reward cost"
+  ],
+  "dataFiles": [
+   "national_monthly",
+   "unit_economics"
+  ]
+ },
+ {
+  "id": "travel",
+  "label": "Travel and flight corridors",
+  "position": [
+   -14,
+   0,
+   -9
+  ],
+  "accent": "#FA9052",
+  "headlineMetric": "Monthly flight bookings",
+  "panels": [
+   "Corridor ranking",
+   "International vs domestic",
+   "Route map"
+  ],
+  "dataFiles": [
+   "corridors"
+  ]
+ },
+ {
+  "id": "retain",
+  "label": "Cohort retention helix",
+  "position": [
+   14,
+   0,
+   -9
+  ],
+  "accent": "#FFFFFF",
+  "headlineMetric": "Month 12 spend ramp",
+  "panels": [
+   "Retention heatmap",
+   "Spend ramp"
+  ],
+  "dataFiles": [
+   "cohorts"
+  ]
+ },
+ {
+  "id": "risk",
+  "label": "Risk and underwriting forge",
+  "position": [
+   -14,
+   0,
+   9
+  ],
+  "accent": "#D7263D",
+  "headlineMetric": "30+ DPD",
+  "panels": [
+   "Vintage heatmap",
+   "DPD by tier",
+   "City ranking"
+  ],
+  "dataFiles": [
+   "risk",
+   "cities"
+  ]
+ },
+ {
+  "id": "capital",
+  "label": "Capital and bank partners",
+  "position": [
+   14,
+   0,
+   9
+  ],
+  "accent": "#B9B4AE",
+  "headlineMetric": "Cash runway",
+  "panels": [
+   "Partner share",
+   "Revenue, cost, net result"
+  ],
+  "dataFiles": [
+   "partners_capital"
+  ]
+ },
+ {
+  "id": "acquire",
+  "label": "Issuance and spend district",
+  "position": [
+   0,
+   0,
+   -15
+  ],
+  "accent": "#FFB48A",
+  "headlineMetric": "Active cards",
+  "panels": [
+   "New cards by city",
+   "Tier mix",
+   "Category mix"
+  ],
+  "dataFiles": [
+   "cities",
+   "partners_capital"
+  ]
+ }
+]

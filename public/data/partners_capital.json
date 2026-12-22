@@ -1,0 +1,22 @@
+{
+ "asOf": "2026-11",
+ "cashCr": 797.3,
+ "runwayMonths": 70.2,
+ "equityRaisedCr": 885.8,
+ "issuanceSharePct": {
+  "Federal Bank": 65,
+  "BOBCARD": 26,
+  "Axis Bank": 9
+ },
+ "merchantCategoryNote": "Mix read from a stacked chart, approximate",
+ "merchantCategoryPctDec26": {
+  "Travel & airlines": 13,
+  "Hotels & stays": 5,
+  "Dining": 13,
+  "Groceries & quick commerce": 15,
+  "Shopping & e-commerce": 19,
+  "Bills & utilities": 9,
+  "Scapia Pay (UPI credit)": 8,
+  "Other": 18
+ }
+}

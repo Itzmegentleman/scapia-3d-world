@@ -1,0 +1,16 @@
+{
+ "asOf": "2026-11",
+ "perActiveCardInr": {
+  "revenue": 433,
+  "interchange": 168,
+  "travel": 174,
+  "otherRevenueDerived": 91,
+  "rewards": -190,
+  "creditLoss": -37,
+  "serveCost": -58,
+  "contribution": 148
+ },
+ "rewardShareOfRevenuePct": 44,
+ "monthlyRevenueCr": 41.5,
+ "monthlyNetResultCr": -9.7
+}

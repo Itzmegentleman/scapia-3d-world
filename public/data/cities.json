@@ -1,0 +1,429 @@
+[
+ {
+  "code": "DEL",
+  "name": "Delhi NCR",
+  "tier": 1,
+  "lat": 28.61,
+  "lon": 77.21,
+  "activeCardsDec26": 110000,
+  "newCardsJan25": 1559,
+  "spendCrJan25": 19.5,
+  "contribNov26": 159,
+  "dpd30Nov26": 2.45,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25",
+   "spendCrJan25",
+   "contribNov26"
+  ]
+ },
+ {
+  "code": "BLR",
+  "name": "Bengaluru",
+  "tier": 1,
+  "lat": 12.97,
+  "lon": 77.59,
+  "activeCardsDec26": 110000,
+  "newCardsJan25": 1559,
+  "spendCrJan25": 19.4,
+  "contribNov26": 148,
+  "dpd30Nov26": 2.49,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25",
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "BOM",
+  "name": "Mumbai",
+  "tier": 1,
+  "lat": 19.08,
+  "lon": 72.88,
+  "activeCardsDec26": 97000,
+  "newCardsJan25": 1376,
+  "spendCrJan25": 17.9,
+  "contribNov26": 168,
+  "dpd30Nov26": 2.2,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25",
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "HYD",
+  "name": "Hyderabad",
+  "tier": 1,
+  "lat": 17.39,
+  "lon": 78.49,
+  "activeCardsDec26": 58000,
+  "newCardsJan25": 826,
+  "spendCrJan25": 10.9,
+  "contribNov26": 150,
+  "dpd30Nov26": 2.14,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25",
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "MAA",
+  "name": "Chennai",
+  "tier": 1,
+  "lat": 13.08,
+  "lon": 80.27,
+  "activeCardsDec26": 45000,
+  "newCardsJan25": 642,
+  "spendCrJan25": 8.5,
+  "contribNov26": 151,
+  "dpd30Nov26": 2.75,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25",
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "PNQ",
+  "name": "Pune",
+  "tier": 1,
+  "lat": 18.52,
+  "lon": 73.86,
+  "activeCardsDec26": 28733,
+  "newCardsJan25": 826,
+  "spendCrJan25": null,
+  "contribNov26": 178,
+  "dpd30Nov26": 2.59,
+  "observedFields": [
+   "newCardsJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "CCU",
+  "name": "Kolkata",
+  "tier": 1,
+  "lat": 22.57,
+  "lon": 88.36,
+  "activeCardsDec26": 32000,
+  "newCardsJan25": 459,
+  "spendCrJan25": null,
+  "contribNov26": 150,
+  "dpd30Nov26": 2.45,
+  "observedFields": [
+   "activeCardsDec26",
+   "newCardsJan25"
+  ]
+ },
+ {
+  "code": "AMD",
+  "name": "Ahmedabad",
+  "tier": 1,
+  "lat": 23.02,
+  "lon": 72.57,
+  "activeCardsDec26": 28733,
+  "newCardsJan25": 367,
+  "spendCrJan25": null,
+  "contribNov26": 150,
+  "dpd30Nov26": 2.45,
+  "observedFields": [
+   "newCardsJan25"
+  ]
+ },
+ {
+  "code": "JAI",
+  "name": "Jaipur",
+  "tier": 2,
+  "lat": 26.91,
+  "lon": 75.79,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 3.2,
+  "contribNov26": 143,
+  "dpd30Nov26": 2.72,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "LKO",
+  "name": "Lucknow",
+  "tier": 2,
+  "lat": 26.85,
+  "lon": 80.95,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 2.9,
+  "contribNov26": 151,
+  "dpd30Nov26": 2.78,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "IXC",
+  "name": "Chandigarh",
+  "tier": 2,
+  "lat": 30.73,
+  "lon": 76.78,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 2.8,
+  "contribNov26": 150,
+  "dpd30Nov26": 2.98,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "IDR",
+  "name": "Indore",
+  "tier": 2,
+  "lat": 22.72,
+  "lon": 75.86,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 2.5,
+  "contribNov26": 142,
+  "dpd30Nov26": 3.06,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "NAG",
+  "name": "Nagpur",
+  "tier": 2,
+  "lat": 21.15,
+  "lon": 79.09,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 141,
+  "dpd30Nov26": 3.06,
+  "observedFields": [
+   "contribNov26"
+  ]
+ },
+ {
+  "code": "COK",
+  "name": "Kochi",
+  "tier": 2,
+  "lat": 9.93,
+  "lon": 76.27,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 2.9,
+  "contribNov26": 140,
+  "dpd30Nov26": 2.66,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "VTZ",
+  "name": "Visakhapatnam",
+  "tier": 2,
+  "lat": 17.69,
+  "lon": 83.22,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": 2.0,
+  "contribNov26": 156,
+  "dpd30Nov26": 3.02,
+  "observedFields": [
+   "spendCrJan25",
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "BBI",
+  "name": "Bhubaneswar",
+  "tier": 2,
+  "lat": 20.3,
+  "lon": 85.82,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 160,
+  "dpd30Nov26": 3.13,
+  "observedFields": [
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "BDQ",
+  "name": "Vadodara",
+  "tier": 2,
+  "lat": 22.31,
+  "lon": 73.18,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 145,
+  "dpd30Nov26": 3.06,
+  "observedFields": []
+ },
+ {
+  "code": "STV",
+  "name": "Surat",
+  "tier": 2,
+  "lat": 21.17,
+  "lon": 72.83,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 145,
+  "dpd30Nov26": 3.06,
+  "observedFields": []
+ },
+ {
+  "code": "BHO",
+  "name": "Bhopal",
+  "tier": 2,
+  "lat": 23.26,
+  "lon": 77.41,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 145,
+  "dpd30Nov26": 3.06,
+  "observedFields": []
+ },
+ {
+  "code": "CJB",
+  "name": "Coimbatore",
+  "tier": 2,
+  "lat": 11.02,
+  "lon": 76.96,
+  "activeCardsDec26": 26322,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 145,
+  "dpd30Nov26": 3.06,
+  "observedFields": []
+ },
+ {
+  "code": "IXM",
+  "name": "Madurai",
+  "tier": 3,
+  "lat": 9.93,
+  "lon": 78.12,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 115,
+  "dpd30Nov26": 3.76,
+  "observedFields": [
+   "contribNov26",
+   "dpd30Nov26"
+  ]
+ },
+ {
+  "code": "IXE",
+  "name": "Mangaluru",
+  "tier": 3,
+  "lat": 12.91,
+  "lon": 74.86,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 108,
+  "dpd30Nov26": 4.29,
+  "observedFields": [
+   "contribNov26"
+  ]
+ },
+ {
+  "code": "GOI",
+  "name": "Goa",
+  "tier": 3,
+  "lat": 15.3,
+  "lon": 74.12,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 122,
+  "dpd30Nov26": 4.29,
+  "observedFields": [
+   "contribNov26"
+  ]
+ },
+ {
+  "code": "TRV",
+  "name": "Thiruvananthapuram",
+  "tier": 3,
+  "lat": 8.52,
+  "lon": 76.94,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 120,
+  "dpd30Nov26": 4.29,
+  "observedFields": [
+   "contribNov26"
+  ]
+ },
+ {
+  "code": "UDR",
+  "name": "Udaipur",
+  "tier": 3,
+  "lat": 24.59,
+  "lon": 73.71,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 118,
+  "dpd30Nov26": 4.29,
+  "observedFields": []
+ },
+ {
+  "code": "RPR",
+  "name": "Raipur",
+  "tier": 3,
+  "lat": 21.25,
+  "lon": 81.63,
+  "activeCardsDec26": 27657,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 118,
+  "dpd30Nov26": 4.29,
+  "observedFields": []
+ },
+ {
+  "code": "IXR",
+  "name": "Ranchi",
+  "tier": 3,
+  "lat": 23.34,
+  "lon": 85.31,
+  "activeCardsDec26": 27661,
+  "newCardsJan25": null,
+  "spendCrJan25": null,
+  "contribNov26": 118,
+  "dpd30Nov26": 4.29,
+  "observedFields": []
+ }
+]

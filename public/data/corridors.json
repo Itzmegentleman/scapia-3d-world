@@ -1,0 +1,158 @@
+{
+ "asOf": "2025-01",
+ "totalCorridors": 19,
+ "monthlyFlightBookings": 4962,
+ "internationalBookings": 3077,
+ "domesticBookings": 1885,
+ "travelFeePerActiveCard": 116,
+ "marketplaceTakeRatePct": 6.1,
+ "note": "16 of 19 corridors were legible in the recording. avgFare null = not visible. Restore the other 3 from the existing repo.",
+ "airports": {
+  "DXB": [
+   25.25,
+   55.36
+  ],
+  "BKK": [
+   13.69,
+   100.75
+  ],
+  "SIN": [
+   1.36,
+   103.99
+  ],
+  "LHR": [
+   51.47,
+   -0.45
+  ],
+  "KUL": [
+   2.74,
+   101.71
+  ],
+  "MLE": [
+   4.19,
+   73.53
+  ],
+  "HND": [
+   35.55,
+   139.78
+  ],
+  "GAU": [
+   26.11,
+   91.59
+  ]
+ },
+ "corridors": [
+  {
+   "origin": "DEL",
+   "destination": "DXB",
+   "monthlyBookings": 554,
+   "avgFareInr": 36500,
+   "international": true
+  },
+  {
+   "origin": "DEL",
+   "destination": "GOI",
+   "monthlyBookings": 499,
+   "avgFareInr": 8200,
+   "international": false
+  },
+  {
+   "origin": "BOM",
+   "destination": "DXB",
+   "monthlyBookings": 388,
+   "avgFareInr": 34000,
+   "international": true
+  },
+  {
+   "origin": "BLR",
+   "destination": "BKK",
+   "monthlyBookings": 388,
+   "avgFareInr": 29500,
+   "international": true
+  },
+  {
+   "origin": "BLR",
+   "destination": "GOI",
+   "monthlyBookings": 388,
+   "avgFareInr": 5600,
+   "international": false
+  },
+  {
+   "origin": "DEL",
+   "destination": "BKK",
+   "monthlyBookings": 333,
+   "avgFareInr": 31000,
+   "international": true
+  },
+  {
+   "origin": "BLR",
+   "destination": "SIN",
+   "monthlyBookings": 333,
+   "avgFareInr": 33500,
+   "international": true
+  },
+  {
+   "origin": "BOM",
+   "destination": "GOI",
+   "monthlyBookings": 333,
+   "avgFareInr": 4800,
+   "international": false
+  },
+  {
+   "origin": "DEL",
+   "destination": "LHR",
+   "monthlyBookings": 166,
+   "avgFareInr": null,
+   "international": true
+  },
+  {
+   "origin": "MAA",
+   "destination": "KUL",
+   "monthlyBookings": 166,
+   "avgFareInr": null,
+   "international": true
+  },
+  {
+   "origin": "BLR",
+   "destination": "COK",
+   "monthlyBookings": 166,
+   "avgFareInr": null,
+   "international": false
+  },
+  {
+   "origin": "DEL",
+   "destination": "UDR",
+   "monthlyBookings": 166,
+   "avgFareInr": null,
+   "international": false
+  },
+  {
+   "origin": "COK",
+   "destination": "MLE",
+   "monthlyBookings": 111,
+   "avgFareInr": null,
+   "international": true
+  },
+  {
+   "origin": "PNQ",
+   "destination": "SIN",
+   "monthlyBookings": 111,
+   "avgFareInr": null,
+   "international": true
+  },
+  {
+   "origin": "BOM",
+   "destination": "GAU",
+   "monthlyBookings": 111,
+   "avgFareInr": null,
+   "international": false
+  },
+  {
+   "origin": "BOM",
+   "destination": "HND",
+   "monthlyBookings": 83,
+   "avgFareInr": null,
+   "international": true
+  }
+ ]
+}
